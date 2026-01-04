@@ -85,14 +85,14 @@ Vibecoding是一种以AI为核心驱动的代码创作方式，强调：
 
 | 🐦 Twitter/X | 📺 频道 | 💬 交流群 |
 |:---:|:---:|:---:|
-| [@Web3KHans](https://x.com/Web3KHans) | **Vibecoding专项频道** | **Vibecoding工作小组** |
+| [@Web3KHans](https://x.com/Web3KHans) | **Vibecoding专项频道** | **Khan's Vibe Lab** |
 | 日常分享 | 项目更新 & 技术分享 | 深度交流 & 协作 |
 | [立即关注](https://x.com/Web3KHans) | _筹备中_ | _筹备中_ |
 
 </div>
 
 ### 📮 其他联系方式
-- 📧 **Email**: 待添加
+- 📧 **Email**: 0xkhan09@proton.me
 - 💼 **GitHub**: [@0xkhan09](https://github.com/0xkhan09)
 
 ## 💭 理念
